@@ -1,0 +1,24 @@
+Correr app en Python
+
+py app.py
+
+Extension para probar endpoints dentro de visual studio code
+
+Thunder Client
+
+Endpoints
+
+localhost:5000/agregarNota  	POST
+
+localhost:5000/listarNotas  	GET
+
+localhost:5000/modificarNota/id PUT
+
+localhost:5000/eliminarNota/id  DELETE
+
+className = "d-flex"
+
+ms-5  -> Margen izquierdo
+me-5  -> Margen derecho
+
+d-flex justify-content-end
